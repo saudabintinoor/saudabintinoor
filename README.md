@@ -52,5 +52,5 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=saudabintinoor&show_icons=true&hide_rank=true&hide=prs,issues&count_private=true&theme=tokyonight" height="150" alt="GitHub Stats" />
   &nbsp;&nbsp;
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saudabintinoor&theme=tokyonight" height="150" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=saudabintinoor&theme=tokyonight" height="150" alt="GitHub Streak" />
 </p>
